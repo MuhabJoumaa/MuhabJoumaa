@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="36" viewBox="0 0 140 36">
+  <title>UML</title>
+  <defs>
+    <clipPath id="badge"><rect width="140" height="36" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#badge)">
+    <rect width="140" height="36" fill="#ffffff"/>
+    <rect x="44" width="96" height="36" fill="#452e7f"/>
+    <text x="92" y="23.5" fill="#ffffff" text-anchor="middle"
+          font-family="Verdana,DejaVu Sans,sans-serif"
+          font-size="14" font-weight="bold" letter-spacing="1">UML</text>
+    <svg x="9" y="5" width="26" height="26" viewBox="6 0 110 128" preserveAspectRatio="xMidYMid meet">
+      <path fill="#fbbd16" d="M26.242 107.832v-36.5l7.004 39.418 11.402 5.676 7.329-32.766v35.852l12.859 6.324V65.328l-19.54-9.246-6.187 28.875-6.246-34.824-19.43-9.297v60.562Zm0 0"/>
+      <path fill="#452e7f" d="m66.633 65.313 20.406-10.594V98.62l28.23-14.598.11 16.547-48.695 25.578Zm0 0"/>
+      <path fill="#962444" d="m58.398 1.508-14.43 12.754s28.16 14.465 31.583 16.175c3.418 1.711 8.285 4.997 3.023 9.864-5.261 4.863-11.05 4.207-15 2.238-3.949-1.977-33.16-16.703-33.16-16.703L15.543 38.46S44.23 53.055 48.969 55.555c4.738 2.5 22.367 8.68 39.082-4.34 16.71-13.02 14.344-17.754 14.344-18.676 0-.918-.395-5.781-3.293-8.809-2.891-3.023-11.313-7.363-14.868-9.207-3.554-1.84-25.836-13.015-25.836-13.015Zm0 0"/>
+    </svg>
+  </g>
+  <rect x="0.75" y="0.75" width="138.5" height="34.5" rx="7.25" fill="none" stroke="#452e7f" stroke-width="1.5"/>
+</svg>
