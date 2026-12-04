@@ -14,6 +14,7 @@
 [![Codeforces](https://img.shields.io/badge/-Codeforces-1f1c1c?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/mohaboko31)
 [![TheGitCity](https://img.shields.io/badge/%F0%9F%8F%99%EF%B8%8F_GitCity-B5F03A?style=for-the-badge&labelColor=111111)](https://www.thegitcity.com/dev/muhabjoumaa)
 [![Avito](./badges/avito.svg)](https://www.avito.ru/nizhniy_novgorod/predlozheniya_uslug/pomosch_po_programmirovaniyu_3411355828)
+[![XING](https://img.shields.io/badge/XING-006567?style=for-the-badge&logo=xing&logoColor=white)](https://www.xing.com/profile/MohamadMuhab_Joumaa064504)
 
 </div>
 
