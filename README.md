@@ -9,7 +9,7 @@
 [![Itch.io](https://img.shields.io/badge/Itch.io-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white)](https://muhab-joumaa.itch.io)
 [![VK Play](https://img.shields.io/badge/VK_Play-%230077FF.svg?style=for-the-badge&logo=vk&logoColor=white)](https://vkplay.ru/play/game/the_green_one)
 [![Kaggle](https://img.shields.io/badge/Kaggle-%2320BEFF.svg?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/mohabjm)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/13718162)
+[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow)](https://stackoverflow.com/users/13718162)
 [![ArtStation](https://img.shields.io/badge/ArtStation-%2313AFF0.svg?style=for-the-badge&logo=artstation&logoColor=white)](https://muhabjoumaa.artstation.com)
 [![Codeforces](https://img.shields.io/badge/-Codeforces-1f1c1c?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/mohaboko31)
 [![TheGitCity](https://img.shields.io/badge/%F0%9F%8F%99%EF%B8%8F_GitCity-B5F03A?style=for-the-badge&labelColor=111111)](https://www.thegitcity.com/dev/muhabjoumaa)
@@ -87,8 +87,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
 ![GLM](https://img.shields.io/badge/GLM-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
-
-<img src="https://f004.backblazeb2.com/file/The-Green-One-Game/1000016910.png" style="background-color: white" width="40" height="40" />
+![JOGL](https://raw.githubusercontent.com/MuhabJoumaa/The-Green-One-Game/main/badges/jogl.svg)
 
 **GLSL** • **BGI / WinBGIm** • **3D Game Programming**
 
@@ -102,7 +101,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Font Awesome](https://img.shields.io/badge/Font_Awesome-%23538DD7.svg?style=for-the-badge&logo=fontawesome&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-%23000000.svg?style=for-the-badge&logo=json&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-%23000000.svg?style=for-the-badge&logo=json)
 ![XML](https://img.shields.io/badge/XML-%23e34c26.svg?style=for-the-badge&logo=xml&logoColor=white)
 
 ---
@@ -113,7 +112,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/Windows_Forms-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![JOGL](The-Green-One-Game/badges/jogl.svg)
+![JavaFX](https://raw.githubusercontent.com/MuhabJoumaa/The-Green-One-Game/main/badges/javafx.svg)
 ![Java Swing](https://img.shields.io/badge/Java_Swing-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JDBC](https://img.shields.io/badge/JDBC-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-%2325A162.svg?style=for-the-badge&logo=junit5&logoColor=white)
@@ -158,7 +157,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ## 📐 Mathematical Modeling | Mathematische Modellierung | Математическое моделирование | النمذجة الرياضية
 
-![MATLAB](The-Green-One-Game/badges/matlab.svg)
+![MATLAB](https://raw.githubusercontent.com/MuhabJoumaa/The-Green-One-Game/main/badges/matlab.svg)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Maple_2015_logo.svg" width="55" height="32" /> **Maple**
 
