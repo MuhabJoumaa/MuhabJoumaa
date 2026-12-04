@@ -13,10 +13,7 @@
 [![ArtStation](https://img.shields.io/badge/ArtStation-%2313AFF0.svg?style=for-the-badge&logo=artstation&logoColor=white)](https://muhabjoumaa.artstation.com)
 [![Codeforces](https://img.shields.io/badge/-Codeforces-1f1c1c?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/mohaboko31)
 [![TheGitCity](https://img.shields.io/badge/%F0%9F%8F%99%EF%B8%8F_GitCity-B5F03A?style=for-the-badge&labelColor=111111)](https://www.thegitcity.com/dev/muhabjoumaa)
-
-<a href="https://www.avito.ru/nizhniy_novgorod/predlozheniya_uslug/pomosch_po_programmirovaniyu_3411355828">
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Avito_logo.svg" width="80" height="30" />
-</a>
+[![Avito](./badges/avito.svg)](https://www.avito.ru/nizhniy_novgorod/predlozheniya_uslug/pomosch_po_programmirovaniyu_3411355828)
 
 </div>
 
@@ -130,8 +127,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-<img src="https://storage.yandexcloud.net/ydb-site-assets/ydb_icon.svg" style="background-color: white;border-radius:4px;padding:2px" width="60" height="30" />
+![YDB](./badges/ydb.svg)
 
 ---
 
@@ -158,12 +154,9 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ## 📐 Mathematical Modeling | Mathematische Modellierung | Математическое моделирование | النمذجة الرياضية
 
 ![MATLAB](https://raw.githubusercontent.com/MuhabJoumaa/The-Green-One-Game/main/badges/matlab.svg)
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Maple_2015_logo.svg" width="55" height="32" /> **Maple**
-
-<img src="https://www.svgrepo.com/show/374065/scilab.svg" width="32" height="32" /> **SciLab**
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Geogebra.svg" width="32" height="32" /> **GeoGebra**
+![Maple](./badges/maple.svg)
+![SciLab](./badges/scilab.svg)
+![GeoGebra](./badges/geogebra.svg)
 
 > **🇬🇧 Mathematics:** Numerical Methods • Linear Algebra • Mathematical Analysis • Differential Equations
 >
