@@ -186,8 +186,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
 ![Visual Paradigm](https://img.shields.io/badge/Visual_Paradigm-%23FF0000.svg?style=for-the-badge&logoColor=white)
 ![Microsoft Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-
-**StarUML** • **Visual Prolog** • **Protégé** • **SSMS** • **MySQL Workbench** • **BPwin**
+![StarUML](./badges/staruml.svg) • **Visual Prolog** • ![Protégé](./badges/protege.svg) • **SSMS** • **MySQL Workbench** • **BPwin**
 
 > **🇬🇧 Network:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
 >
