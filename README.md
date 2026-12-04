@@ -113,9 +113,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Windows Forms](https://img.shields.io/badge/Windows_Forms-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-
-<img src="https://the-green-one-game.s3.us-west-004.backblazeb2.com/JavaFX_Logo.png" style="background-color:white;border-radius:4px;padding:2px" width="60" height="30" />
-
+![JOGL](The-Green-One-Game/badges/jogl.svg)
 ![Java Swing](https://img.shields.io/badge/Java_Swing-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JDBC](https://img.shields.io/badge/JDBC-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-%2325A162.svg?style=for-the-badge&logo=junit5&logoColor=white)
@@ -160,7 +158,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ## 📐 Mathematical Modeling | Mathematische Modellierung | Математическое моделирование | النمذجة الرياضية
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="32" height="32" /> **MATLAB**
+![MATLAB](The-Green-One-Game/badges/matlab.svg)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Maple_2015_logo.svg" width="55" height="32" /> **Maple**
 
