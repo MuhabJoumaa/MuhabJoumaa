@@ -196,13 +196,13 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 >
 > **🇸🇦 الشبكات:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
 
-> **🇬🇧 Concepts:** OOP • UML • Multithreading • DSA (Data Structures & Algorithms) • Windows • Agile • MPI & MPJ • JNI
+> **🇬🇧 Concepts:** OOP • ![UML](./badges/uml.svg) • Multithreading • DSA (Data Structures & Algorithms) • Windows • Agile • MPI & MPJ • JNI
 >
-> **🇩🇪 Konzepte:** OOP • UML • Multithreading • DSA (Datenstrukturen & Algorithmen) • Windows • Agile • MPI & MPJ • JNI
+> **🇩🇪 Konzepte:** OOP • ![UML](./badges/uml.svg) • Multithreading • DSA (Datenstrukturen & Algorithmen) • Windows • Agile • MPI & MPJ • JNI
 >
-> **🇷🇺 Концепции:** OOP • UML • многопоточность • DSA (структуры данных и алгоритмы) • Windows • Agile • MPI & MPJ • JNI
+> **🇷🇺 Концепции:** OOP • ![UML](./badges/uml.svg) • многопоточность • DSA (структуры данных и алгоритмы) • Windows • Agile • MPI & MPJ • JNI
 >
-> **🇸🇦 المفاهيم:** OOP • UML • Multithreading • DSA (هياكل البيانات والخوارزميات) • Windows • Agile • MPI & MPJ • JNI
+> **🇸🇦 المفاهيم:** OOP • ![UML](./badges/uml.svg) • البرمجة المتوازية وتعدد الثريدز • DSA (هياكل البيانات والخوارزميات) • Windows • Agile • MPI & MPJ • JNI
 
 ---
 
