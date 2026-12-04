@@ -8,7 +8,7 @@
     <rect x="56" width="84" height="36" fill="#c91121"/>
     <text x="98" y="23.5" fill="#ffffff" text-anchor="middle"
           font-family="Verdana,DejaVu Sans,sans-serif"
-          font-size="14" font-weight="bold" letter-spacing="1">Scilab</text>
+          font-size="14" font-weight="bold" letter-spacing="1">SciLab</text>
     <svg x="7" y="7" width="42" height="22" viewBox="1 8.5 29 15" preserveAspectRatio="xMidYMid meet">
       <path d="M16.087,9.207a.656.656,0,1,1-.08,1.194A.661.661,0,0,1,16.087,9.207Z" style="fill:#c91121"/>
       <path d="M12.67,10.29a.708.708,0,0,1,1.014.427.7.7,0,1,1-1.014-.427Z" style="fill:#c91121"/>
