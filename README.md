@@ -84,10 +84,9 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ## 🎮 Graphics & Game Development | Grafik & Spieleentwicklung | Графика и разработка игр | الرسوميات وتطوير الألعاب
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=fff)
 ![GLM](https://img.shields.io/badge/GLM-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
 ![JOGL](https://raw.githubusercontent.com/MuhabJoumaa/The-Green-One-Game/main/badges/jogl.svg)
-
-**GLSL** • **BGI / WinBGIm** • **3D Game Programming**
 
 ---
 
@@ -97,7 +96,6 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Font Awesome](https://img.shields.io/badge/Font_Awesome-%23538DD7.svg?style=for-the-badge&logo=fontawesome&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-%23000000.svg?style=for-the-badge&logo=json)
 ![XML](https://img.shields.io/badge/XML-%23e34c26.svg?style=for-the-badge&logo=xml&logoColor=white)
@@ -124,7 +122,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Microsoft SQL Server](https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=mssqlserver-white&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
@@ -139,16 +137,18 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![scikit-learn](https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Matplotlib](https://custom-icon-badges.demolab.com/badge/Matplotlib-71D291?style=for-the-badge&logo=matplotlib&logoColor=fff)
 ![Ontologies](https://img.shields.io/badge/Ontologies-%23FF6F00.svg?style=for-the-badge&logo=semanticweb&logoColor=white)
 
 ---
 
 ## ☁️ Cloud & DevOps | Cloud & DevOps | Облачные технологии и DevOps | الحوسبة السحابية وDevOps
 
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=msazure&logoColor=white)
+![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops-white&logoColor=fff)
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ---
 
@@ -171,8 +171,8 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ## 🧰 Tools & Concepts | Werkzeuge & Konzepte | Инструменты и концепции | الأدوات والمفاهيم
 
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visual-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
@@ -186,7 +186,8 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
 ![Visual Paradigm](https://img.shields.io/badge/Visual_Paradigm-%23FF0000.svg?style=for-the-badge&logoColor=white)
 ![Microsoft Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-![StarUML](./badges/staruml.svg) • **Visual Prolog** • ![Protégé](./badges/protege.svg) • **SSMS** • **MySQL Workbench** • **BPwin**
+![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black)
+![StarUML](./badges/staruml.svg) • **Visual Prolog** • ![Protégé](./badges/protege.svg)![Protégé](./badges/ssms.svg)![MySQL Workbench](./badges/mysql_workbench.svg) • **BPwin**
 
 > **🇬🇧 Network:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
 >
