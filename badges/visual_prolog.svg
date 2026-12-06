@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="36" viewBox="0 0 168 36">
+  <title>Visual Prolog</title>
+  <defs>
+    <clipPath id="badge"><rect width="168" height="36" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#badge)">
+    <rect width="168" height="36" fill="#ffffff"/>
+    <rect x="44" width="124" height="36" fill="#d01189"/>
+    <text x="106" y="23" fill="#ffffff" text-anchor="middle"
+          font-family="Verdana,DejaVu Sans,sans-serif"
+          font-size="13" font-weight="bold" letter-spacing="0.5">Visual Prolog</text>
+    <svg x="8" y="5" width="28" height="26" viewBox="0 3 32 29" preserveAspectRatio="xMidYMid meet">
+      <path d="M24.99 9.35C22.77 14.08 16.1 18.16 12.06 21.23C10.85 22.14 8.61 24.38 7.02 24.08C1.41 19.48 4.29 8.74 10.61 6.14C14.42 4.58 19.02 4.71 22.41 7.12C23.34 7.78 23.93 8.83 24.99 9.35ZM26.89 13.3C27.17 15.4 27.56 18.08 26.9 20.15C24.91 26.42 16.53 30.66 10.64 26.9C16.06 22.37 21.48 17.83 26.89 13.3Z" fill="#d01189" fill-rule="evenodd" stroke="#d01189" stroke-width="0.25" stroke-linejoin="round"/>
+      <path d="M31.94 4.27C31.94 5.08 31.94 5.9 31.94 6.71C30.26 8.9 28.58 11.1 26.89 13.3C21.48 17.83 16.06 22.37 10.64 26.9C7.45 27.48 4.92 31.15 1.37 30.5C-0.08 27.74 3.1 25.79 4.5 23.89C5.09 25.1 6.52 25.79 7.02 24.08C8.61 24.38 10.85 22.14 12.06 21.23C16.1 18.16 22.77 14.08 24.99 9.35C25.42 8.73 25.85 8.12 26.28 7.5C25.89 7.17 25.5 6.83 25.1 6.5C26.83 5.05 29.72 3.82 31.94 4.27Z" fill="#11d7d8" fill-rule="evenodd" stroke="#11d7d8" stroke-width="0.25" stroke-linejoin="round"/>
+    </svg>
+  </g>
+  <rect x="0.75" y="0.75" width="166.5" height="34.5" rx="7.25" fill="none" stroke="#d01189" stroke-width="1.5"/>
+</svg>
