@@ -187,7 +187,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![Microsoft Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
 ![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?style=for-the-badge&logo=notepad%2b%2b&logoColor=black)
 ![UML](./badges/uml.svg)
-![StarUML](./badges/staruml.svg) • **Visual Prolog** • ![Protégé](./badges/protege.svg)![Protégé](./badges/ssms.svg)![MySQL Workbench](./badges/mysql_workbench.svg) • **BPwin**
+![StarUML](./badges/staruml.svg) ![Visual Prolog](./badges/visual_prolog.svg) ![Protégé](./badges/protege.svg)![Protégé](./badges/ssms.svg)![MySQL Workbench](./badges/mysql_workbench.svg) • **BPwin**
 
 > **🇬🇧 Network:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
 >
