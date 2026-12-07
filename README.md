@@ -275,21 +275,21 @@ Online-2D/3D-Spiel mit einer eigenen Spiel-Engine, sozialen Funktionen, Multipla
 
 ### 🇬🇧
 
-Real-time multiplayer (2 players) dice game developed in Java using socket communication.
+Real-time multiplayer (8 players max.) dice game developed in Java using socket communication.
 
 ### 🇩🇪
 
-Echtzeit-Multiplayer-Würfelspiel, entwickelt in Java mit Socket-Kommunikation.
+Echtzeit-Multiplayer-Würfelspiel (8 Spieler max.), entwickelt in Java mit Socket-Kommunikation.
 
 ### 🇷🇺
 
-Многопользовательская игра в кости в реальном времени, разработанная на Java с использованием Socket-коммуникации.
+Многопользовательская игра в кости в реальном времени (8 игроков макс.), разработанная на Java с использованием Socket-коммуникации.
 
 ### 🇸🇦
 
-لعبة نرد متعددة اللاعبين (لاعبان) في الوقت الحقيقي، تم تطويرها باستخدام Java واتصال الـSocket.
+لعبة نرد متعددة اللاعبين (ثمانية لاعبين حد أقصى) في الوقت الحقيقي، تم تطويرها باستخدام Java واتصال الـSocket.
 
-**Stack:** `Java` `Sockets` `Java Swing`
+**Stack:** `Java` `Sockets` `Multithreading` `Java Swing`
 
 </td>
 
