@@ -239,7 +239,7 @@ Eine 3D-Spiel-Engine, die von Grund auf mit C/C++ und OpenGL entwickelt wurde. S
 
 <td width="50%" valign="top">
 
-## 🌐 The Green One | The Green One | The Green One | The Green One
+## 🌐 The Green One
 
 <a href="https://muhab-joumaa.itch.io/the-green-one">
 <img src="https://the-green-one-game.s3.us-west-004.backblazeb2.com/%D0%B8%D0%B3%D1%80%D0%B0.jpg" width="100%" style="border-radius:8px" />
@@ -275,21 +275,21 @@ Online-2D/3D-Spiel mit einer eigenen Spiel-Engine, sozialen Funktionen, Multipla
 
 ### 🇬🇧
 
-Real-time multiplayer dice game developed in Java using multithreading and socket communication.
+Real-time multiplayer (2 players) dice game developed in Java using socket communication.
 
 ### 🇩🇪
 
-Echtzeit-Multiplayer-Würfelspiel, entwickelt in Java mit Multithreading und Socket-Kommunikation.
+Echtzeit-Multiplayer-Würfelspiel, entwickelt in Java mit Socket-Kommunikation.
 
 ### 🇷🇺
 
-Многопользовательская игра в кости в реальном времени, разработанная на Java с использованием многопоточности и Socket-Kommunikation.
+Многопользовательская игра в кости в реальном времени, разработанная на Java с использованием Socket-коммуникации.
 
 ### 🇸🇦
 
-لعبة نرد متعددة اللاعبين في الوقت الحقيقي، تم تطويرها باستخدام Java وMultithreading واتصال الـSocket.
+لعبة نرد متعددة اللاعبين (لاعبان) في الوقت الحقيقي، تم تطويرها باستخدام Java واتصال الـSocket.
 
-**Stack:** `Java` `Sockets` `Multithreading`
+**Stack:** `Java` `Sockets` `Java Swing`
 
 </td>
 
