@@ -1,8 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0d1117&height=200&section=header&text=Muhab%20Joumaa&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=Game%20Developer%20%7C%20Software%20Engineer%20%7C%20Applied%20Mathematician&descColor=8b949e&descAlignY=58&animation=fadeIn" width="100%" />
+[🇬🇧 English](./README.md) • [🇩🇪 Deutsch](./README.de.md) • [🇷🇺 Русский](./README.ru.md) • [🇸🇦 العربية](./README.ar.md)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=C%2B%2B+%7C+Java+%7C+OpenGL+%7C+Game+Engine+Development;Machine+Learning+%7C+Cloud+%7C+DevOps;Turning+complex+ideas+into+interactive+experiences)](https://git.io/typing-svg)
+</div>
+
+---
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0d1117&height=200§ion=header&text=Muhab%20Joumaa&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=Game%20Developer%20%7C%20Software%20Engineer%20%7C%20Applied%20Mathematician&descColor=8b949e&descAlignY=58&animation=fadeIn" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=58A6FF¢er=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=C%2B%2B+%7C+Java+%7C+OpenGL+%7C+Game+Engine+Development;Machine+Learning+%7C+Cloud+%7C+DevOps;Turning+complex+ideas+into+interactive+experiences)](https://git.io/typing-svg)
 
 <br/>
 
@@ -18,9 +25,6 @@
 </div>
 
 ---
-
-# 📊 GitHub Stats | GitHub-Statistiken | Статистика GitHub | إحصائيات GitHub
-
 <div align="center">
 
 ![Stats](profile/github-dashboard-glow.gif)
@@ -28,10 +32,7 @@
 </div>
 
 ---
-
-# 👨‍💻 About Me | Über mich | Обо мне | نبذة عني
-
-### 🇬🇧 English
+# 👨‍💻 About Me
 
 Software Developer with a background in **Applied Mathematics**, specializing in **game development, game engines, 3D graphics, and complex software systems**.
 
@@ -39,35 +40,10 @@ I have professional experience at **CarX LLC** and an extensive freelance backgr
 
 I enjoy working close to the system level and turning mathematical and technical concepts into interactive software and games.
 
-### 🇩🇪 Deutsch
-
-Softwareentwickler mit einem Hintergrund in **Angewandter Mathematik**, spezialisiert auf **Spieleentwicklung, Spiel-Engines, 3D-Grafik und komplexe Softwaresysteme**.
-
-Ich verfüge über Berufserfahrung bei **CarX LLC** sowie über umfangreiche Erfahrung als Freelancer mit **mehr als 180 verifizierten Bewertungen**. Meine wichtigsten Interessen und Fachgebiete umfassen **C/C++, Java, OpenGL, Multithreading, Algorithmen, maschinelles Lernen und Softwarearchitektur**.
-
-Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konzepte in interaktive Software und Spiele um.
-
-### 🇷🇺 Русский
-
-Разработчик программного обеспечения с образованием в области **прикладной математики**, специализирующийся на **разработке игр, игровых движках, 3D-графике и сложных программных системах**.
-
-Имею профессиональный опыт работы в **CarX LLC**, а также значительный опыт фриланс-разработки с **более чем 180 подтверждёнными отзывами**. Мои основные интересы и направления включают **C/C++, Java, OpenGL, многопоточность, алгоритмы, машинное обучение и архитектуру программного обеспечения**.
-
-Мне нравится работать на системном уровне и превращать математические и технические концепции в интерактивное программное обеспечение и игры.
-
-### 🇸🇦 العربية
-
-مطور برمجيات حاصل على خلفية أكاديمية في **الرياضيات التطبيقية**، ومتخصص في **تطوير الألعاب، ومحركات الألعاب، والرسوميات ثلاثية الأبعاد، والأنظمة البرمجية المعقدة**.
-
-لدي خبرة مهنية في **CarX LLC**، بالإضافة إلى خبرة واسعة في العمل الحر مع **أكثر من 180 تقييماً موثقاً**. تشمل أهم مجالات اهتمامي وخبرتي **C/C++ وJava وOpenGL والبرمجة متعددة الخيوط والخوارزميات والتعلم الآلي وهندسة البرمجيات**.
-
-أستمتع بالعمل على مستوى النظام وتحويل المفاهيم الرياضية والتقنية إلى برامج وألعاب تفاعلية.
-
 ---
+# 🛠️ Tech Stack
 
-# 🛠️ Tech Stack | Technologien | Технологии | التقنيات
-
-## 🔤 Programming Languages | Programmiersprachen | Языки программирования | لغات البرمجة
+## 🔤 Programming Languages
 
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -80,7 +56,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ---
 
-## 🎮 Graphics & Game Development | Grafik & Spieleentwicklung | Графика и разработка игр | الرسوميات وتطوير الألعاب
+## 🎮 Graphics & Game Development
 
 ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=fff)
@@ -89,7 +65,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ---
 
-## 🌐 Web & Frameworks | Webentwicklung & Frameworks | Веб-разработка и Frameworks | تطوير الويب والأطر البرمجية
+## 🌐 Web & Frameworks
 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white)
@@ -101,7 +77,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ---
 
-## 📦 Libraries & Frameworks | Bibliotheken & Frameworks | Библиотеки и Frameworks | المكتبات والأطر
+## 📦 Libraries & Frameworks
 
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
@@ -117,7 +93,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ---
 
-## 🗄️ Databases | Datenbanken | Базы данных | قواعد البيانات
+## 🗄️ Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
@@ -129,7 +105,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ---
 
-## 🤖 Machine Learning & Data Science | Maschinelles Lernen & Datenwissenschaft | Машинное обучение и Data Science | التعلم الآلي وعلوم البيانات
+## 🤖 Machine Learning & Data Science
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
@@ -141,7 +117,7 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ---
 
-## ☁️ Cloud & DevOps | Cloud & DevOps | Облачные технологии и DevOps | الحوسبة السحابية وDevOps
+## ☁️ Cloud & DevOps
 
 ![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=msazure&logoColor=white)
 ![Azure DevOps](https://custom-icon-badges.demolab.com/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azure-devops-white&logoColor=fff)
@@ -151,24 +127,18 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 
 ---
 
-## 📐 Mathematical Modeling | Mathematische Modellierung | Математическое моделирование | النمذجة الرياضية
+## 📐 Mathematical Modeling
 
 ![MATLAB](https://raw.githubusercontent.com/MuhabJoumaa/The-Green-One-Game/main/badges/matlab.svg)
 ![Maple](./badges/maple.svg)
 ![SciLab](./badges/scilab.svg)
 ![GeoGebra](./badges/geogebra.svg)
 
-> **🇬🇧 Mathematics:** Numerical Methods • Linear Algebra • Mathematical Analysis • Differential Equations
->
-> **🇩🇪 Mathematik:** Numerische Methoden • Lineare Algebra • Mathematische Analysis • Differentialgleichungen
->
-> **🇷🇺 Математика:** Численные методы • Линейная алгебра • Математический анализ • Дифференциальные уравнения
->
-> **🇸🇦 الرياضيات:** الطرق العددية • الجبر الخطي • التحليل الرياضي • المعادلات التفاضلية
+> **Mathematics:** Numerical Methods • Linear Algebra • Mathematical Analysis • Differential Equations
 
 ---
 
-## 🧰 Tools & Concepts | Werkzeuge & Konzepte | Инструменты и концепции | الأدوات والمفاهيم
+## 🧰 Tools & Concepts
 
 ![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -189,54 +159,25 @@ Ich arbeite gerne auf Systemebene und setze mathematische sowie technische Konze
 ![UML](./badges/uml.svg)
 ![StarUML](./badges/staruml.svg) ![Visual Prolog](./badges/visual_prolog.svg) ![Protégé](./badges/protege.svg)![Protégé](./badges/ssms.svg)![MySQL Workbench](./badges/mysql_workbench.svg) ![ERwin](./badges/erwin.svg)
 
-> **🇬🇧 Network:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
->
-> **🇩🇪 Netzwerk:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
->
-> **🇷🇺 Сети:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
->
-> **🇸🇦 الشبكات:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
+> **Network:** HTTP/S • FTP • POP3 • IMAP • SMTP • TCP/IP
 
-> **🇬🇧 Concepts:** OOP • Multithreading • DSA (Data Structures & Algorithms) • Windows • Agile • MPI & MPJ • JNI
->
-> **🇩🇪 Konzepte:** OOP • Multithreading • DSA (Datenstrukturen & Algorithmen) • Windows • Agile • MPI & MPJ • JNI
->
-> **🇷🇺 Концепции:** OOP • многопоточность • DSA (структуры данных и алгоритмы) • Windows • Agile • MPI & MPJ • JNI
->
-> **🇸🇦 المفاهيم:** OOP • البرمجة المتوازية وتعدد الثريدز • DSA (هياكل البيانات والخوارزميات) • Windows • Agile • MPI & MPJ • JNI
+> **Concepts:** OOP • Multithreading • DSA (Data Structures & Algorithms) • Windows • Agile • MPI & MPJ • JNI
 
 ---
-
-# 🕹️ Featured Projects | Ausgewählte Projekte | Избранные проекты | أبرز المشاريع
+# 🕹️ Featured Projects
 
 <table>
 
 <tr>
-
 <td width="50%" valign="top">
 
-## 🔧 3D Game Engine | 3D-Spiel-Engine | 3D-игровой движок | محرك ألعاب ثلاثي الأبعاد
-
-### 🇬🇧 English
+## 🔧 3D Game Engine
 
 A 3D game engine developed from scratch using C/C++ and OpenGL. It implements motion calculations, camera control, collision detection, shadow rendering, fog effects, and interactive 3D environments.
-
-### 🇩🇪 Deutsch
-
-Eine 3D-Spiel-Engine, die von Grund auf mit C/C++ und OpenGL entwickelt wurde. Sie umfasst Bewegungsberechnungen, Kamerasteuerung, Kollisionserkennung, Schatten-Rendering, Nebeleffekte und interaktive 3D-Umgebungen.
-
-### 🇷🇺 Русский
-
-3D-игровой движок, разработанный с нуля на C/C++ и OpenGL. Реализованы расчёт движения, управление камерой, обнаружение столкновений, отображение теней, эффекты тумана и интерактивные 3D-среды.
-
-### 🇸🇦 العربية
-
-محرك ألعاب ثلاثي الأبعاد تم تطويره من الصفر باستخدام C/C++ وOpenGL. يتضمن حسابات الحركة، والتحكم بالكاميرا، واكتشاف التصادمات، وعرض الظلال، وتأثيرات الضباب، والبيئات ثلاثية الأبعاد التفاعلية.
 
 **Stack:** `C++` `C` `OpenGL` `GLM` `GLSL`
 
 </td>
-
 <td width="50%" valign="top">
 
 ## 🌐 The Green One
@@ -245,139 +186,59 @@ Eine 3D-Spiel-Engine, die von Grund auf mit C/C++ und OpenGL entwickelt wurde. S
 <img src="https://the-green-one-game.s3.us-west-004.backblazeb2.com/%D0%B8%D0%B3%D1%80%D0%B0.jpg" width="100%" style="border-radius:8px" />
 </a>
 
-### 🇬🇧
-
 Online 2D/3D game featuring a custom engine, social features, multiplayer functionality, and 3D assets created with Blender.
-
-### 🇩🇪
-
-Online-2D/3D-Spiel mit einer eigenen Spiel-Engine, sozialen Funktionen, Multiplayer-Funktionalität und mit Blender erstellten 3D-Assets.
-
-### 🇷🇺
-
-Онлайн-игра 2D/3D с собственным игровым движком, социальными функциями, многопользовательским режимом и 3D-ассетами, созданными в Blender.
-
-### 🇸🇦
-
-لعبة 2D/3D عبر الإنترنت تحتوي على محرك ألعاب مخصص، وميزات اجتماعية، ووظائف متعددة اللاعبين، وأصول ثلاثية الأبعاد تم إنشاؤها باستخدام Blender.
 
 **Stack:** `Java` `Java AWT` `JavaFX` `C++` `HTML/CSS/JS` `Object Pascal` `Blender`
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
 
-## 🎲 Network Dice Game | Netzwerk-Würfelspiel | Сетевая игра в кости | لعبة النرد الشبكية
-
-### 🇬🇧
+## 🎲 Network Dice Game
 
 Real-time multiplayer (8 players max.) dice game developed in Java using socket communication.
-
-### 🇩🇪
-
-Echtzeit-Multiplayer-Würfelspiel (8 Spieler max.), entwickelt in Java mit Socket-Kommunikation.
-
-### 🇷🇺
-
-Многопользовательская игра в кости в реальном времени (8 игроков макс.), разработанная на Java с использованием Socket-коммуникации.
-
-### 🇸🇦
-
-لعبة نرد متعددة اللاعبين (ثمانية لاعبين حد أقصى) في الوقت الحقيقي، تم تطويرها باستخدام Java واتصال الـSocket.
 
 **Stack:** `Java` `Sockets` `Multithreading` `Java Swing`
 
 </td>
-
 <td width="50%" valign="top">
 
-## 🐍 Advanced Snake | Erweiterte Snake-Version | Расширенная Snake | Snake متقدمة
-
-### 🇬🇧
+## 🐍 Advanced Snake
 
 Enhanced Snake game for PC and Android, using a LinkedList-based architecture with Java Swing/AWT.
-
-### 🇩🇪
-
-Erweiterte Snake-Version für PC und Android mit einer LinkedList-basierten Architektur und Java Swing/AWT.
-
-### 🇷🇺
-
-Расширенная версия игры Snake для ПК и Android с архитектурой на основе LinkedList и Java Swing/AWT.
-
-### 🇸🇦
-
-نسخة متقدمة من لعبة Snake للحاسوب وAndroid باستخدام بنية تعتمد على LinkedList وJava Swing/AWT.
 
 **Stack:** `Java` `Android` `Swing` `AWT` `LinkedList`
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%" valign="top">
 
-## 🖥️ Assembly Projects | Assembly-Projekte | Проекты на Assembly | مشاريع Assembly
-
-### 🇬🇧
+## 🖥️ Assembly Projects
 
 Collection of low-level Assembly projects, including a 2D game, keyboard interrupt handler, and real-time operating system simulation.
-
-### 🇩🇪
-
-Sammlung von Low-Level-Assembly-Projekten, darunter ein 2D-Spiel, ein Tastatur-Interrupt-Handler und eine Echtzeit-Betriebssystemsimulation.
-
-### 🇷🇺
-
-Набор низкоуровневых проектов на Assembly, включая 2D-игру, обработчик прерывания клавиатуры и симуляцию операционной системы реального времени.
-
-### 🇸🇦
-
-مجموعة من مشاريع Assembly منخفضة المستوى، تشمل لعبة ثنائية الأبعاد، ومعالج مقاطعة لوحة المفاتيح، ومحاكاة نظام تشغيل في الوقت الحقيقي.
 
 **Stack:** `MASM` `TASM` `MASM16` `MASM32`
 
 </td>
-
 <td width="50%" valign="top">
 
-## 🧭 Mire — Text Adventure | Textadventure | Текстовое приключение | مغامرة نصية
-
-### 🇬🇧
+## 🧭 Mire — Text Adventure
 
 Single- and multiplayer text adventure game built entirely from scratch in Clojure. Players explore their surroundings, navigate in different directions, earn money, and engage in combat.
-
-### 🇩🇪
-
-Ein Einzel- und Multiplayer-Textadventure, das vollständig in Clojure entwickelt wurde. Spieler erkunden ihre Umgebung, bewegen sich in verschiedene Richtungen, verdienen Geld und kämpfen gegeneinander.
-
-### 🇷🇺
-
-Одно- и многопользовательская текстовая приключенческая игра, полностью разработанная на Clojure. Игроки исследуют окружающий мир, перемещаются в разных направлениях, зарабатывают деньги и участвуют в сражениях.
-
-### 🇸🇦
-
-لعبة مغامرات نصية فردية ومتعددة اللاعبين تم تطويرها بالكامل باستخدام Clojure. يستكشف اللاعبون البيئة المحيطة، ويتنقلون في اتجاهات مختلفة، ويكسبون المال، ويشاركون في القتال.
 
 **Stack:** `Clojure`
 
 </td>
-
 </tr>
 
 <tr>
-
 <td colspan="2">
 
-## 📊 Other Notable Work | Weitere bemerkenswerte Projekte | Другие заметные проекты | مشاريع أخرى بارزة
-
-### 🇬🇧 English
+## 📊 Other Notable Work
 
 - **Django Educational Management Web Application**
 - **Financial systems using C# / .NET**
@@ -387,69 +248,16 @@ Ein Einzel- und Multiplayer-Textadventure, das vollständig in Clojure entwickel
 - **Desktop applications using WPF / Windows Forms**
 - **Mathematical and numerical modeling projects**
 
-### 🇩🇪 Deutsch
-
-- **Django-Webanwendung zur Verwaltung von Bildungseinrichtungen**
-- **Finanzsysteme mit C# / .NET**
-- **Modelle des maschinellen Lernens zur Preis- und Markenprognose**
-- **Automatisierungs-Bots**
-- **Werkzeuge zur Datenbankverwaltung**
-- **Desktop-Anwendungen mit WPF / Windows Forms**
-- **Projekte zur mathematischen und numerischen Modellierung**
-
-### 🇷🇺 Русский
-
-- **Веб-приложение для управления образовательными учреждениями на Django**
-- **Финансовые системы на C# / .NET**
-- **Модели машинного обучения для прогнозирования цен и брендов**
-- **Боты для автоматизации**
-- **Инструменты управления базами данных**
-- **Desktop-приложения с использованием WPF / Windows Forms**
-- **Проекты математического и численного моделирования**
-
-### 🇸🇦 العربية
-
-- **تطبيق ويب لإدارة المؤسسات التعليمية باستخدام Django**
-- **أنظمة مالية باستخدام C# / .NET**
-- **نماذج التعلم الآلي للتنبؤ بالأسعار والعلامات التجارية**
-- **روبوتات لأتمتة المهام**
-- **أدوات لإدارة قواعد البيانات**
-- **تطبيقات سطح المكتب باستخدام WPF / Windows Forms**
-- **مشاريع في النمذجة الرياضية والعددية**
-
 </td>
-
 </tr>
-
 </table>
 
 ---
-
-# 🏆 Achievements | Erfolge | Достижения | الإنجازات
-
-<table>
-
-<tr>
-
-<td width="60%" valign="top">
+# 🏆 Achievements
 
 ## 🎤 Game Development Conference — CarX LLC (2024)
 
-### 🇬🇧
-
 Award for the presented game project at a 2024 Game Development and Game Engine Development Conference.
-
-### 🇩🇪
-
-Auszeichnung für das präsentierte Spieleprojekt auf einer Konferenz für Spieleentwicklung und Entwicklung von Spiel-Engines im Jahr 2024.
-
-### 🇷🇺
-
-Награда за представленный игровой проект на конференции по разработке игр и игровых движков в 2024 году.
-
-### 🇸🇦
-
-جائزة عن مشروع اللعبة الذي تم تقديمه في مؤتمر تطوير الألعاب ومحركات الألعاب لعام 2024.
 
 <img src="profile/Gratitude.jpg" width="220" style="border-radius:10px;" />
 
@@ -457,55 +265,20 @@ Auszeichnung für das präsentierte Spieleprojekt auf einer Konferenz für Spiel
 
 ## 🥇 International Olympiad in Informatics
 
-### 🇬🇧
-
 Reached the penultimate round of the International Olympiad in Informatics competition.
-
-### 🇩🇪
-
-Erreichen der vorletzten Runde der **Internationalen Informatik-Olympiade**.
-
-### 🇷🇺
-
-Выход в предпоследний этап **Международной олимпиады по информатике**.
-
-### 🇸🇦
-
-الوصول إلى المرحلة قبل النهائية من **الأولمبياد الدولي للمعلوماتية**.
 
 <br/>
 
 ## ⭐ 180+ Verified Freelance Reviews
 
-### 🇬🇧
-
 More than 180 verified reviews from freelance software development and tutoring projects.
-
-### 🇩🇪
-
-Mehr als 180 verifizierte Bewertungen aus Freelance-Projekten in Softwareentwicklung und Nachhilfe.
-
-### 🇷🇺
-
-Более 180 подтверждённых отзывов за проекты в области разработки программного обеспечения и обучения.
-
-### 🇸🇦
-
-أكثر من 180 تقييماً موثقاً لمشاريع تطوير البرمجيات والتدريس والعمل الحر.
 
 <img src="https://i.postimg.cc/fRH3vRW8/avito-reviews.jpg" width="220" style="border-radius:10px;" />
 
-</td>
-
-</tr>
-
-</table>
-
 ---
+# 📘 Education & Certifications
 
-# 📘 Education & Certifications | Ausbildung & Zertifikate | Образование и сертификаты | التعليم والشهادات
-
-## 🎓 Education | Ausbildung | Образование | التعليم
+## 🎓 Education
 
 **B.Sc. Computer Technologies & Applied Mathematics**
 
@@ -514,27 +287,9 @@ Mehr als 180 verifizierte Bewertungen aus Freelance-Projekten in Softwareentwick
 📅 **2019 – 2024**  
 🏅 **GPA: 91.2%**
 
-### 🇩🇪
-
-**Bachelor of Science in Computertechnologien und Angewandter Mathematik**
-
-*Kuban State University, Krasnodar, Russland*
-
-### 🇷🇺
-
-**Бакалавр по компьютерным технологиям и прикладной математике**
-
-*Кубанский государственный университет, Краснодар, Россия*
-
-### 🇸🇦
-
-**بكالوريوس في تقنيات الحاسوب والرياضيات التطبيقية**
-
-*جامعة كوبان الحكومية، كراسنودار، روسيا*
-
 ---
 
-## 🗣️ Languages | Sprachen | Языки | اللغات
+## 🗣️ Languages
 
 - **English**: B2+
 - **Deutsch**: B2
@@ -544,57 +299,41 @@ Mehr als 180 verifizierte Bewertungen aus Freelance-Projekten in Softwareentwick
 
 ---
 
-## 📜 Certifications | Zertifikate | Сертификаты | الشهادات
+## 📜 Certifications
 
-| Year | 🇬🇧 English | 🇩🇪 Deutsch | 🇷🇺 Русский | 🇸🇦 العربية |
-|---|---|---|---|---|
-| **2026** | Microsoft Azure Fundamentals **AZ-900** | Microsoft Azure Fundamentals **AZ-900** | Microsoft Azure Fundamentals **AZ-900** | Microsoft Azure Fundamentals **AZ-900** |
-| **2026** | IBM Cloud Essentials | IBM Cloud Essentials | IBM Cloud Essentials | IBM Cloud Essentials |
-| **2026** | Goethe-Zertifikat German **B1** | Goethe-Zertifikat Deutsch **B1** | Goethe-Zertifikat по немецкому языку **B1** | شهادة Goethe في اللغة الألمانية **B1** |
-| **2025** | Duolingo English Test **B2** | Duolingo English Test **B2** | Duolingo English Test **B2** | اختبار Duolingo للغة الإنجليزية **B2** |
-| **2024** | Goethe-Zertifikat German **A1** | Goethe-Zertifikat Deutsch **A1** | Goethe-Zertifikat по немецкому языку **A1** | شهادة Goethe في اللغة الألمانية **A1** |
-| **2020** | Pre-university Russian Engineering Course | Voruniversitärer russischer Ingenieurkurs | Довузовский курс русского языка по инженерному профилю | دورة تمهيدية جامعية في اللغة الروسية – المسار الهندسي |
-| **2019** | TOEFL iBT | TOEFL iBT | TOEFL iBT | TOEFL iBT |
-| **2017** | International Olympiad in Informatics Training | Vorbereitung auf die Internationale Informatik-Olympiade | Подготовка к Международной олимпиаде по информатике | تدريب الأولمبياد الدولي للمعلوماتية |
-| 🔄 **WIP** | AWS Certified Solutions Architect *(in preparation)* | AWS Certified Solutions Architect *(in Vorbereitung)* | AWS Certified Solutions Architect *(в процессе подготовки)* | AWS Certified Solutions Architect *(قيد التحضير)* |
-
----
-
-# 🚀 What I Like Building | Was ich gerne entwickle | Что я люблю создавать | ما أحب بناءه
-
-| 🇬🇧 English | 🇩🇪 Deutsch | 🇷🇺 Русский | 🇸🇦 العربية |
-|---|---|---|---|
-| Game Engines | Spiel-Engines | Игровые движки | محركات الألعاب |
-| 3D Graphics | 3D-Grafik | 3D-графика | الرسوميات ثلاثية الأبعاد |
-| Interactive Applications | Interaktive Anwendungen | Интерактивные приложения | التطبيقات التفاعلية |
-| High-Performance Software | Hochleistungssoftware | Высокопроизводительное ПО | البرمجيات عالية الأداء |
-| Machine Learning | Maschinelles Lernen | Машинное обучение | التعلم الآلي |
-| Mathematical Software | Mathematische Software | Математическое программное обеспечение | البرمجيات الرياضية |
-| Complex Systems | Komplexe Systeme | Сложные системы | الأنظمة المعقدة |
-| Developer Tools | Entwicklertools | Инструменты разработчика | أدوات المطورين |
+| Year | Certification |
+|---|---|
+| **2026** | Microsoft Azure Fundamentals **AZ-900** |
+| **2026** | IBM Cloud Essentials |
+| **2026** | Goethe-Zertifikat German **B1** |
+| **2025** | Duolingo English Test **B2** |
+| **2024** | Goethe-Zertifikat German **A1** |
+| **2020** | Pre-university Russian Engineering Course |
+| **2019** | TOEFL iBT |
+| **2017** | International Olympiad in Informatics Training |
+| 🔄 **WIP** | AWS Certified Solutions Architect *(in preparation)* |
 
 ---
+# 🚀 What I Like Building
 
+| English |
+|---|
+| Game Engines |
+| 3D Graphics |
+| Interactive Applications |
+| High-Performance Software |
+| Machine Learning |
+| Mathematical Software |
+| Complex Systems |
+| Developer Tools |
+
+---
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0d1117&height=120&section=footer&text=Let's+Build+Something+Extraordinary&fontSize=22&fontColor=58a6ff&fontAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1f2e,100:0d1117&height=120§ion=footer&text=Let's+Build+Something+Extraordinary&fontSize=22&fontColor=58a6ff&fontAlignY=65&animation=fadeIn" width="100%" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=MuhabJoumaa&label=Profile%20Views%20from%2016/08/2026&color=blue)
 
-### 🇬🇧 English
-
-*"Striving to turn complex ideas into interactive experiences and innovative solutions."*
-
-### 🇩🇪 Deutsch
-
-*"Ich strebe danach, komplexe Ideen in interaktive Erlebnisse und innovative Lösungen zu verwandeln."*
-
-### 🇷🇺 Русский
-
-*"Стремлюсь превращать сложные идеи в интерактивные решения и инновационные продукты."*
-
-### 🇸🇦 العربية
-
-*"أسعى إلى تحويل الأفكار المعقدة إلى تجارب تفاعلية وحلول مبتكرة."*
+"Striving to turn complex ideas into interactive experiences and innovative solutions."
 
 </div>
